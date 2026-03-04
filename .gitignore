@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code / Editor
+.vscode/
+*.code-workspace
+
+# Backups & Temporäre Dateien
+*copy.py
+*.bak
+*.tmp
+skipTo_temp.gcode
+
+# Generierte G-Code Dateien / Testdaten
+*.gcode
+
+# Tool Konfigurationen / Lokale Agenten-Daten
+.zencoder/
+.zenflow/
+AGENTS.MD
+
+# System
+.DS_Store
+Thumbs.db
